@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mokdong-shirts-note.roomlab-dangsan.xyz/sitemap.xml
+Sitemap: https://mokdong-shirts-note.roomlab-dangsan.xyz/sitemap-pages.xml
